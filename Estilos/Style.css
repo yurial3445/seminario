@@ -1,0 +1,65 @@
+
+/*edição do index e as demais paginas*/
+
+header{/*parte de cima o cabesalho contem o titulo 
+    e o conrole de musica  */
+
+    display: table-header-group;
+    background-color: rgb(255, 220, 174);
+    width: 100%;
+    height: 100px;
+}
+
+nav{ /*area dos link de acesso a outras paginas */
+
+    margin-bottom:10px;
+    display: block;
+    background-color: burlywood;
+    width: 100%;
+    height: 100px;
+}
+
+#tronco{/* conteudo, contem imagens e texto */
+    margin: 20px;
+    display: inline-flex;
+    background-color: rgb(224, 9, 9);
+    width: 100%;
+    height:750px;
+}
+
+
+#conteudo{/*imagem com texto*/
+    margin-bottom: 20px;
+    margin-left: 50px;
+    display: table-cell;
+    background-color: rgb(115, 0, 150);
+    width: 350px;
+    height: 350px;
+}
+
+#col_esq{/*area com texto*/
+
+    display: table-cell;
+    margin-left: 100px;
+    background-color:aqua;
+    width: 200px;
+    height: 250px;
+}
+
+#banner{
+
+    margin-bottom:10px;
+    display: block;
+    background-color: rgb(211, 17, 185);
+    width: 100%;
+    height: 100px;
+}
+
+footer{/*rodape do site*/
+
+    margin-bottom:10px;
+    display:table-footer-group;
+    background-color: rgb(255, 217, 0);
+    width: 100%;
+    height: 200px;
+}
